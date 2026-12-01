@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-CA" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Create a New Presentation with Copilot in PowerPoint – Follow-Along</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#1b2430;--muted:#4a5565;--line:#d9e0ea;--brand:#0f5c8c;--brand2:#0b4a72;--soft:#e8f2fa;--ok:#e9f6ee;--okb:#2f7d4f;--warn:#fff6e0;--warnb:#9a6a00;--code:#0f1720;--codeink:#e6edf3;--pill:#eef1f5;--onbrand:#fff}
+@media (prefers-color-scheme: dark){:root{--bg:#0f141a;--card:#161d25;--ink:#e6edf3;--muted:#a9b4c2;--line:#2a3542;--brand:#5fb3e8;--brand2:#8fcaf0;--soft:#14283a;--ok:#13291d;--okb:#7fd3a0;--warn:#2b2410;--warnb:#f2c766;--code:#0a0e13;--codeink:#e6edf3;--pill:#202a35;--onbrand:#0b1520}}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+header.top{position:sticky;inset-block-start:0;z-index:5;background:var(--card);border-block-end:1px solid var(--line)}
+.bar{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bar b{color:var(--brand)}
+.bar nav{display:flex;gap:6px;flex-wrap:wrap}
+.bar nav a{text-decoration:none;color:var(--ink);background:var(--pill);padding:5px 11px;border-radius:999px;font-size:14px}
+.bar nav a:hover{background:var(--soft);color:var(--brand)}
+.hero{background:linear-gradient(135deg,#0b4a72,#0f5c8c 55%,#1c7fb8);color:#fff}
+.hero .in{max-width:1100px;margin:0 auto;padding:40px 20px 34px}
+.hero h1{margin:0 0 8px;font-size:clamp(26px,4vw,38px);line-height:1.2}
+.hero p{margin:0;max-width:760px;color:#e4f1fb;font-size:17px}
+main{max-width:1100px;margin:0 auto;padding:10px 20px 60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-block:22px;scroll-margin-block-start:70px}
+h2{margin:0 0 6px;font-size:26px;color:var(--brand2)}
+h3{margin:24px 0 8px;font-size:19px}
+h3.fg{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-block:18px 8px}
+h4{margin:18px 0 6px;font-size:16px}
+.sub{color:var(--muted);margin:0 0 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-block:14px}
+.card{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--soft)}
+.card:hover{border-color:var(--brand)}
+.card .n{display:inline-block;background:var(--brand);color:var(--onbrand);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600}
+.card h3{margin:10px 0 4px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px}
+a.file{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--card)}
+a.file:hover{border-color:var(--brand);background:var(--soft)}
+a.file .fi{font-size:22px;line-height:1}
+a.file b{display:block;font-size:14px;word-break:break-word;color:var(--brand2)}
+a.file small{color:var(--muted);font-size:13px}
+.copy{border:1px solid var(--line);border-radius:10px;margin-block:10px;overflow:hidden}
+.copy-h{display:flex;align-items:center;gap:8px;background:var(--pill);padding:6px 10px;border-block-end:1px solid var(--line)}
+.copy-h .lbl{font-weight:600;font-size:14px}
+.tag{font-size:12px;background:var(--soft);color:var(--brand2);border-radius:999px;padding:1px 8px}
+.cb{margin-inline-start:auto;border:1px solid var(--brand);background:var(--brand);color:var(--onbrand);border-radius:7px;padding:4px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.cb.done{background:var(--okb);border-color:var(--okb);color:var(--onbrand)}
+pre{margin:0;padding:12px 14px;background:var(--code);color:var(--codeink);white-space:pre-wrap;word-wrap:break-word;font-family:Consolas,"Cascadia Mono",Menlo,monospace;font-size:13.5px;line-height:1.5}
+.steps{padding-inline-start:22px}
+.steps li{margin-block:6px}
+.note{border-radius:10px;padding:12px 14px;margin-block:12px;background:var(--soft);border-inline-start:4px solid var(--brand)}
+.note.ok{background:var(--ok);border-color:var(--okb)}
+.note.warn{background:var(--warn);border-color:var(--warnb)}
+.tw{overflow-x:auto;margin-block:10px}
+table{border-collapse:collapse;inline-size:100%;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+th{background:var(--pill)}
+.run{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-block:12px}
+.run .lob{display:inline-block;background:var(--brand);color:var(--onbrand);border-radius:999px;padding:1px 10px;font-size:12.5px;font-weight:600}
+.run .exp{color:var(--muted);font-size:14px;margin:6px 0 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-block:10px}
+summary{cursor:pointer;font-weight:600}
+kbd{background:var(--pill);border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
+footer{max-width:1100px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:13.5px}
+a{color:var(--brand)}
+
+.upd{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600;margin-block-end:12px}
+.demo-meta{display:flex;flex-wrap:wrap;gap:8px;margin-block:4px 12px}
+.demo-meta span{background:var(--pill);border-radius:999px;padding:2px 10px;font-size:13px}
+.demo-meta span.feat{background:var(--brand);color:var(--onbrand);font-weight:600}
+.scen{background:var(--soft);border-radius:10px;padding:12px 14px;margin-block:10px}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar"><b>Copilot in PowerPoint · Follow-along</b>
+<nav><a href="#start">Start here</a><a href="#files">Demo files</a><a href="#d1">Demo 1</a><a href="#d2">Demo 2</a><a href="#d3">Demo 3</a><a href="#d4">Demo 4</a><a href="#d5">Demo 5</a><a href="#d6">Demo 6</a><a href="#d7">Demo 7</a><a href="#wrap">Wrap-up</a></nav></div></header>
+<div class="hero"><div class="in"><span class="upd">Last updated: November 30, 2026</span>
+<h1>Create a new presentation with Copilot in PowerPoint</h1>
+<p>Seven short demos, one for each feature on the Microsoft Support page, with a banking scenario for a different team in each. Copy the prompts, use the demo files and follow along.</p></div></div>
+<main>
+
+<section id="start"><h2>Start here</h2>
+<p>These demos use a fictional company, <b>Woodgrove Bank</b>, and fictional clients. Any resemblance to real organizations, people or data is coincidental.</p>
+<div class="note warn"><b>Use only the demo prompts and files on this page.</b> Don't add client, employee or other confidential information to these exercises.</div>
+<h3>Before you start</h3>
+<ol class="steps"><li>Open PowerPoint (the desktop app for Microsoft 365, or PowerPoint on the web at <b>microsoft365.com</b>).</li><li>Create a OneDrive folder called <b>PowerPoint Copilot Practice</b>. Copilot finds your Word files there.</li><li>Download the demo files below and upload them to that folder. Demos 1 to 3 only need the copyable prompts.</li><li>Menu names in Copilot change from time to time. If a button is named a little differently, look for the closest match.</li></ol>
+<div class="note "><b>Don't see Copilot?</b> It might not be included with your Microsoft 365 subscription, or it may not be available based on your organization's settings.</div>
+<h3>The basic steps</h3>
+<div class="tw"><table><thead><tr><th>Step</th><th>What you do</th></tr></thead><tbody><tr><td>1</td><td>Start a new presentation in PowerPoint.</td></tr><tr><td>2</td><td>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</td></tr><tr><td>3</td><td><i>Optional:</i> choose an AI model from the model selector, or leave it on <b>Auto</b>.</td></tr><tr><td>4</td><td>If your organization requires a Brand Kit, choose it in <b>Select brand</b>. Otherwise, skip this step.</td></tr><tr><td>5</td><td>In the prompt box, describe the presentation you want.</td></tr><tr><td>6</td><td>Answer Copilot's clarifying questions, or skip them and let Copilot decide.</td></tr><tr><td>7</td><td>Review the deck. Copilot gathers context, generates content and uses your template (and Brand Kit, if selected).</td></tr></tbody></table></div>
+<h3>Choose a demo</h3>
+<div class="cards"><a class="card" href="#d1"><span class="n">Demo 1</span><h3>Create a presentation from a prompt</h3><p><b>Retail banking</b> · Branch manager</p></a><a class="card" href="#d2"><span class="n">Demo 2</span><h3>Choose an AI model</h3><p><b>Human resources</b> · Talent and onboarding advisor</p></a><a class="card" href="#d3"><span class="n">Demo 3</span><h3>Answer (or skip) Copilot&#x27;s clarifying questions</h3><p><b>Risk and compliance</b> · Fraud prevention specialist</p></a><a class="card" href="#d4"><span class="n">Demo 4</span><h3>Create a presentation from a Word document</h3><p><b>Commercial banking</b> · Relationship manager</p></a><a class="card" href="#d5"><span class="n">Demo 5</span><h3>Use Word Styles so Copilot understands your document</h3><p><b>Branch operations</b> · Procedures analyst</p></a><a class="card" href="#d6"><span class="n">Demo 6</span><h3>Bring your images into the deck</h3><p><b>Wealth management</b> · Financial advisor</p></a><a class="card" href="#d7"><span class="n">Demo 7</span><h3>Start with your organization&#x27;s template or Brand Kit</h3><p><b>Marketing and communications</b> · Marketing manager</p></a></div>
+<div class="tw"><table><thead><tr><th>Demo</th><th>Feature from the support page</th><th>Line of business</th><th>Demo data</th></tr></thead><tbody><tr><td><a href="#d1">1</a></td><td>Describe the presentation you want</td><td>Retail banking</td><td>Copyable prompt</td></tr><tr><td><a href="#d2">2</a></td><td>Model selector (or Auto)</td><td>Human resources</td><td>Copyable prompt</td></tr><tr><td><a href="#d3">3</a></td><td>Clarifying questions</td><td>Risk and compliance</td><td>Copyable prompt and answers</td></tr><tr><td><a href="#d4">4</a></td><td>Create from a file</td><td>Commercial banking</td><td>Word file</td></tr><tr><td><a href="#d5">5</a></td><td>Best practice: Word Styles</td><td>Branch operations</td><td>Word file</td></tr><tr><td><a href="#d6">6</a></td><td>Best practice: include relevant images</td><td>Wealth management</td><td>Word file with charts</td></tr><tr><td><a href="#d7">7</a></td><td>Templates and Brand Kits</td><td>Marketing and communications</td><td>Word file</td></tr></tbody></table></div>
+</section>
+
+<section id="files"><h2>Demo files</h2>
+<p class="sub">Fictional Word documents with no macros or external links. Select a file to download it, then upload it to OneDrive or open it in Word for the web.</p>
+<div class="files"><a class="file" href="files/Commercial-Client-Review-Northwind.docx" download><span class="fi">📄</span><span><b>Commercial-Client-Review-Northwind.docx</b><small>Demo 4 · Commercial banking client review (uses Word Styles)</small></span></a><a class="file" href="files/Ops-Procedure-Update-Returned-Cheque-NO-STYLES.docx" download><span class="fi">📄</span><span><b>Ops-Procedure-Update-Returned-Cheque-NO-STYLES.docx</b><small>Demo 5 · Branch operations procedure (no styles yet)</small></span></a><a class="file" href="files/Wealth-Retirement-Income-Seminar.docx" download><span class="fi">📄</span><span><b>Wealth-Retirement-Income-Seminar.docx</b><small>Demo 6 · Wealth client seminar with 2 charts</small></span></a><a class="file" href="files/Marketing-Student-Banking-Launch-Brief.docx" download><span class="fi">📄</span><span><b>Marketing-Student-Banking-Launch-Brief.docx</b><small>Demo 7 · Marketing launch brief</small></span></a></div>
+</section>
+
+<section id="d1"><h2>Demo 1 · Create a presentation from a prompt</h2>
+<div class="demo-meta"><span class="feat">Feature: Describe the presentation you want</span><span>🏦 Retail banking</span><span>👤 Branch manager</span></div>
+<div class="scen"><b>Scenario:</b> You manage a busy branch. Your Monday team huddle starts in 15 minutes and you need a short deck on this quarter's client experience priorities. All the details you need are in the prompt below.</div>
+<ol class="steps"><li>Start a new <b>blank presentation</b> in PowerPoint.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>Leave the model set to <b>Auto</b> for now. If you see <b>Select brand</b>, you can skip it for this demo.</li><li>Copy the prompt below, paste it into the prompt box and send it.</li><li>If Copilot asks clarifying questions, skip them for now and let Copilot decide. (You'll practise answering them in Demo 3.)</li><li>Review the deck Copilot creates.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Prompt</span><button type="button" class="cb">Copy</button></div><pre>Create a 6-slide presentation for a 15-minute team huddle at a retail bank branch. The topic is improving the client experience this quarter.
+
+Include:
+- Our 3 priorities: shorter wait times (goal: under 8 minutes), more clients using mobile banking (goal: 70%) and warm referrals to our advisors (goal: 25 a month)
+- Last month&#x27;s results: average wait time 11 minutes, 62% of clients using mobile banking and 18 referrals
+- One short story about a client who had a great experience
+- 3 simple actions for the team this week
+- A final slide with 2 discussion questions
+
+Tone: upbeat and practical. Use short bullet points and simple visuals.</pre></div><div class="note ok"><b>What to look for:</b> about 6 slides, the numbers exactly as you gave them (11 minutes, 62%, 18 referrals), a client story slide and a discussion slide at the end.</div><div class="copy"><div class="copy-h"><span class="lbl">Try next (optional)</span><button type="button" class="cb">Copy</button></div><pre>Add a slide that compares last month&#x27;s results with our goals in a simple table.</pre></div></section>
+<section id="d2"><h2>Demo 2 · Choose an AI model</h2>
+<div class="demo-meta"><span class="feat">Feature: Model selector (or Auto)</span><span>🏦 Human resources</span><span>👤 Talent and onboarding advisor</span></div>
+<div class="scen"><b>Scenario:</b> You welcome a new group of contact centre hires every month. You want to see whether a different AI model gives you a deck you like better, so you'll run the same prompt twice and compare.</div>
+<ol class="steps"><li>Start a new <b>blank presentation</b> in PowerPoint.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>Find the <b>model selector</b> and leave it set to <b>Auto</b>. Paste the prompt below and send it.</li><li>Start a <b>second</b> blank presentation and open Copilot again.</li><li>This time, choose a different model from the model selector, then paste and send the <b>same</b> prompt.</li><li>Put the two decks side by side and compare them with the checklist below.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Prompt (use it in both presentations)</span><button type="button" class="cb">Copy</button></div><pre>Create a 7-slide welcome presentation for new employees joining a bank&#x27;s contact centre next Monday.
+
+Cover:
+- A welcome from the team
+- What the first week looks like: day 1 is setup and security training, days 2 and 3 are systems training, days 4 and 5 are call shadowing
+- Who to ask for help
+- Our 3 service values: listen first, own the answer, make it simple
+- Tips for a great first month
+
+Tone: warm and friendly.</pre></div><div class="tw"><table><thead><tr><th>Compare</th><th>Deck 1 (Auto)</th><th>Deck 2 (other model)</th></tr></thead><tbody><tr><td>Is the first-week schedule correct (days 1 to 5)?</td><td></td><td></td></tr><tr><td>Are all 3 service values there, word for word?</td><td></td><td></td></tr><tr><td>Does the tone feel warm and friendly?</td><td></td><td></td></tr><tr><td>Which visuals and layout do you prefer?</td><td></td><td></td></tr><tr><td>Which would you use with fewer edits?</td><td></td><td></td></tr></tbody></table></div><div class="note "><b>Don't see a model selector?</b> Your organization may not offer one yet. That's fine. Leave it on <b>Auto</b>, run the prompt once and move on.</div></section>
+<section id="d3"><h2>Demo 3 · Answer (or skip) Copilot's clarifying questions</h2>
+<div class="demo-meta"><span class="feat">Feature: Clarifying questions</span><span>🏦 Risk and compliance</span><span>👤 Fraud prevention specialist</span></div>
+<div class="scen"><b>Scenario:</b> You've been asked to run a short fraud awareness session for front-line teams. You start with a short prompt on purpose, so Copilot asks you questions before it builds the deck.</div>
+<ol class="steps"><li>Start a new <b>blank presentation</b> in PowerPoint.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>Paste the short prompt below and send it.</li><li>Copilot may ask about the audience, how long the deck should be, the design direction and the kind of imagery. Use the <b>answers</b> below to reply.</li><li>Review the deck. Then try it again in a new presentation with the same short prompt, but <b>skip</b> the questions and let Copilot decide. Compare the two decks.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Short prompt</span><button type="button" class="cb">Copy</button></div><pre>Create a presentation on spotting common fraud scams for front-line bank employees.</pre></div><div class="copy"><div class="copy-h"><span class="lbl">Answers to Copilot&#x27;s questions</span><button type="button" class="cb">Copy</button></div><pre>Audience: branch and contact centre employees with mixed experience levels.
+Length: 8 slides for a 20-minute session.
+Design: clean and professional, blue tones, plenty of white space.
+Imagery: simple icons and illustrations, no photos of people.
+Content: 4 common scams (callers pretending to be from the bank, e-Transfer request scams, romance scams and investment scams), red flags to watch for, what to say to a client you&#x27;re worried about, how to escalate a concern, and a 3-question quiz at the end.</pre></div><div class="note "><b>If Copilot doesn't ask any questions:</b> start a new presentation and send the short prompt with the answers pasted right after it. Same result, one step.</div><div class="note ok"><b>What to look for:</b> the answered version should have 8 slides, all 4 scams, an escalation slide and a quiz. The skipped version shows what Copilot chooses on its own.</div></section>
+<section id="d4"><h2>Demo 4 · Create a presentation from a Word document</h2>
+<div class="demo-meta"><span class="feat">Feature: Create from a file</span><span>🏦 Commercial banking</span><span>👤 Relationship manager</span></div>
+<div class="scen"><b>Scenario:</b> You have an annual review meeting with the CFO of a business client, Northwind Traders. Your notes are already written up in Word. Turn them into a client-ready deck in minutes.</div>
+<div class="files"><a class="file" href="files/Commercial-Client-Review-Northwind.docx" download><span class="fi">📄</span><span><b>Commercial-Client-Review-Northwind.docx</b><small>Demo 4 · Commercial banking client review (uses Word Styles)</small></span></a></div><ol class="steps"><li>Download the file and save it to your <b>PowerPoint Copilot Practice</b> folder in OneDrive.</li><li>Start a new <b>blank presentation</b> in PowerPoint.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>In the Copilot prompt box, type <kbd>/</kbd> and start typing the file name, then select the file. (Or use <b>+</b> / the attach option to add it from OneDrive.)</li><li>Paste the prompt below after the file name, then send it.</li><li>Review the deck against the Word document.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Prompt</span><button type="button" class="cb">Copy</button></div><pre>Create a presentation from this file for a 20-minute annual review meeting with the client&#x27;s CFO.
+- Make one slide for each main section of the document.
+- Keep every number exactly as it appears in the document.
+- Show the year-in-review numbers as a table or a simple chart.
+- End with the next steps, owners and dates.</pre></div><div class="note ok"><b>What to look for:</b> one slide per Heading 1 section, revenue shown as $48.2M to $52.5M (+9%), and a next-steps slide with owners and dates. Always check numbers against the source.</div><div class="note "><b>Tip:</b> Copilot works best with Word documents that are smaller than 24 MB.</div></section>
+<section id="d5"><h2>Demo 5 · Use Word Styles so Copilot understands your document</h2>
+<div class="demo-meta"><span class="feat">Feature: Best practice: Word Styles</span><span>🏦 Branch operations</span><span>👤 Procedures analyst</span></div>
+<div class="scen"><b>Scenario:</b> You wrote a procedure update, but the headings are just bold text. Copilot can't easily tell where one section ends and the next begins. You'll fix that with Word Styles, then build the deck.</div>
+<div class="files"><a class="file" href="files/Ops-Procedure-Update-Returned-Cheque-NO-STYLES.docx" download><span class="fi">📄</span><span><b>Ops-Procedure-Update-Returned-Cheque-NO-STYLES.docx</b><small>Demo 5 · Branch operations procedure (no styles yet)</small></span></a></div><ol class="steps"><li>Save the file to your <b>PowerPoint Copilot Practice</b> folder in OneDrive.</li><li><i>Optional:</i> create a deck from the file as it is (use the prompt below) and notice where the slides break.</li><li>Open the file in <b>Word for the web</b>. Select each heading and apply the style shown in the table below from <b>Home</b> &gt; <b>Styles</b>. Word saves automatically.</li><li>Start a new blank presentation, open Copilot, add the file with <kbd>/</kbd> and send the prompt again.</li><li>Compare: the sections and steps should now line up with your headings.</li></ol><div class="tw"><table><thead><tr><th>Text in the document</th><th>Style to apply</th></tr></thead><tbody><tr><td>Procedure Update: Handling a Returned Cheque</td><td>Title</td></tr><tr><td>Why we're changing this · What's changing · Step-by-step · Who to contact · Key dates</td><td>Heading 1</td></tr><tr><td>Step 1: Confirm the return · Step 2: Contact the client · Step 3: Decide on the fee · Step 4: Record and close</td><td>Heading 2</td></tr><tr><td>Everything else</td><td>Leave as Normal</td></tr></tbody></table></div><div class="copy"><div class="copy-h"><span class="lbl">Prompt</span><button type="button" class="cb">Copy</button></div><pre>Create a short training presentation from this file for branch staff and contact centre agents.
+- Make one slide for each section.
+- Show the 4 steps as a simple process.
+- Finish with a slide on the key dates.</pre></div><div class="note ok"><b>Why this matters:</b> when you organize a document with Styles in Word, Copilot better understands its structure and how to split it into slides.</div></section>
+<section id="d6"><h2>Demo 6 · Bring your images into the deck</h2>
+<div class="demo-meta"><span class="feat">Feature: Best practice: include relevant images</span><span>🏦 Wealth management</span><span>👤 Financial advisor</span></div>
+<div class="scen"><b>Scenario:</b> You're hosting an evening seminar for clients aged 50 to 65 about turning savings into retirement income. Your Word notes already include two charts you want on the slides.</div>
+<div class="files"><a class="file" href="files/Wealth-Retirement-Income-Seminar.docx" download><span class="fi">📄</span><span><b>Wealth-Retirement-Income-Seminar.docx</b><small>Demo 6 · Wealth client seminar with 2 charts</small></span></a></div><ol class="steps"><li>Save the file to your <b>PowerPoint Copilot Practice</b> folder in OneDrive.</li><li>Start a new <b>blank presentation</b> in PowerPoint.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>In the Copilot prompt box, type <kbd>/</kbd> and start typing the file name, then select the file. (Or use <b>+</b> / the attach option to add it from OneDrive.)</li><li>Paste the prompt below and send it.</li><li>Check which slides include the income mix chart and the key ages timeline.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Prompt</span><button type="button" class="cb">Copy</button></div><pre>Create a presentation from this file for a 30-minute client seminar.
+- Use the charts from the document on the matching slides.
+- Keep the tone clear and reassuring, and avoid jargon.
+- Explain each acronym the first time it appears.
+- Put the general-information disclaimer on the last slide.</pre></div><div class="note ok"><b>What to look for:</b> Copilot tries to use images it finds in your Word document. Look for both charts, plain-language wording and the disclaimer on the last slide.</div><div class="copy"><div class="copy-h"><span class="lbl">If a chart is missing, try</span><button type="button" class="cb">Copy</button></div><pre>Add the retirement income mix chart from the document to the slide about where retirement income comes from.</pre></div></section>
+<section id="d7"><h2>Demo 7 · Start with your organization's template or Brand Kit</h2>
+<div class="demo-meta"><span class="feat">Feature: Templates and Brand Kits</span><span>🏦 Marketing and communications</span><span>👤 Marketing manager</span></div>
+<div class="scen"><b>Scenario:</b> You're launching a new student banking package and need an internal briefing deck that looks on-brand from the first slide.</div>
+<div class="files"><a class="file" href="files/Marketing-Student-Banking-Launch-Brief.docx" download><span class="fi">📄</span><span><b>Marketing-Student-Banking-Launch-Brief.docx</b><small>Demo 7 · Marketing launch brief</small></span></a></div><h3>Step 1 · Choose how to make it on-brand</h3><div class="tw"><table><thead><tr><th>If…</th><th>Do this</th></tr></thead><tbody><tr><td>Copilot shows <b>Select brand</b></td><td>Choose your organization's Brand Kit. You'll see it attached to the prompt box, and Copilot applies it to the deck.</td></tr><tr><td>Your team has a standard PowerPoint template</td><td>Open that template file first, then open Copilot. Starting with a template tells Copilot to keep its theme and design and use its existing layouts.</td></tr><tr><td>You have neither today</td><td>Start a blank presentation, pick a theme from the <b>Design</b> tab, then open Copilot. It's good practice for the template approach.</td></tr></tbody></table></div><h3>Step 2 · Create the deck</h3><ol class="steps"><li>Save the file to your <b>PowerPoint Copilot Practice</b> folder in OneDrive.</li><li>Open Copilot using the <b>Copilot</b> icon at the bottom-right corner of the screen.</li><li>In the Copilot prompt box, type <kbd>/</kbd> and start typing the file name, then select the file. (Or use <b>+</b> / the attach option to add it from OneDrive.)</li><li>Paste the prompt below and send it.</li><li>Check that the deck uses your template or brand colours, fonts and layouts.</li></ol><div class="copy"><div class="copy-h"><span class="lbl">Prompt</span><button type="button" class="cb">Copy</button></div><pre>Using this presentation&#x27;s design and layouts, create an 8-slide internal launch briefing from this file for branch, contact centre and digital teams.
+Include:
+- The offer
+- Who it&#x27;s for
+- The key dates as a timeline
+- What each team needs to do
+- The goals
+Follow the language reminders in the file.</pre></div><div class="note ok"><b>What to look for:</b> your template's or Brand Kit's look, a timeline for the key dates, a slide for each team, and "subject to approval" wording for the credit card (never "guaranteed approval").</div><div class="note "><b>Creating or updating Brand Kits:</b> People with permission can select <b>Manage kits</b> to add logos, templates, fonts, colours, images and brand voice, then select <b>Publish Brand Kit</b>. Most people will only need to <b>select</b> one.</div></section>
+
+<section id="wrap"><h2>Wrap-up</h2>
+<h3>A simple prompt formula</h3>
+<div class="copy"><div class="copy-h"><span class="lbl">Prompt formula</span><button type="button" class="cb">Copy</button></div><pre>Create a [number]-slide presentation for [audience] about [topic].
+Include: [key points, numbers or sections].
+Tone: [for example, upbeat, formal, reassuring].
+Design: [colours, imagery, layout style].
+End with: [next steps, questions or a summary].</pre></div>
+<h3>Review before you present</h3>
+<div class="copy"><div class="copy-h"><span class="lbl">Review prompt (use in Copilot on your finished deck)</span><button type="button" class="cb">Copy</button></div><pre>Look at this presentation and tell me:
+1. Which slides have too much text
+2. Any numbers I should double-check
+3. One slide I could cut to keep it under 10 minutes</pre></div>
+<h3>✅ Habits to start on day one</h3>
+<ul><li>Give Copilot the audience, length, tone and key facts up front, or answer its questions.</li><li>Use Word Styles in your source documents so each section becomes a clean slide.</li><li>Start from your organization's template or Brand Kit so the deck is on-brand from the start.</li><li>Always check numbers, names and claims against the source. You own the final deck.</li></ul>
+<h3>💬 Share in chat</h3>
+<ul><li>Which demo was closest to your day-to-day work?</li><li>Which made the biggest difference: a detailed prompt, answering the questions or a styled Word document?</li><li>What's one presentation you build regularly that you'll try with Copilot this week?</li></ul>
+<h3>Learn more</h3>
+<ul><li><a href="https://support.microsoft.com/en-us/powerpoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint">Create a new presentation with Copilot in PowerPoint</a> (Microsoft Support)</li></ul>
+</section>
+</main>
+<footer>Built for GitHub Pages. Fictional sample data only. Based on the Microsoft Support article "Create a new presentation with Copilot in PowerPoint". Copilot features and menu names can change, so check Microsoft Support for the latest guidance.</footer>
+<script>
+document.querySelectorAll('.cb').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.closest('.copy').querySelector('pre').innerText;
+    var done=function(){b.textContent='Copied ✓';b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done');},1600);};
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,function(){fb(t);done();});}else{fb(t);done();}
+  });
+});
+function fb(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(a);}
+</script>
+</body>
+</html>
